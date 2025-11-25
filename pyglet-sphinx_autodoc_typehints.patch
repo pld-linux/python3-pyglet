@@ -1,0 +1,11 @@
+--- pyglet-2.1.11/doc/conf.py.orig	2025-06-28 14:59:10.784658700 +0200
++++ pyglet-2.1.11/doc/conf.py	2025-11-22 22:00:53.963856796 +0100
+@@ -65,7 +65,7 @@ class _RstSnippetParser(RSTParser):
+         """Override to skip processing rst_epilog/rst_prolog for typing."""
+ 
+ 
+-sphinx_autodoc_typehints.parser.RSTParser = _RstSnippetParser
++sphinx_autodoc_typehints.RSTParser = _RstSnippetParser
+ 
+ 
+ def write_build(data, filename):
